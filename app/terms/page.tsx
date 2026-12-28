@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 // this page governs the product.
 //
 // The boundary section here is about EMPLOYMENT DECISIONS, because that is this product's // actual failure mode. Hiring is regulated nearly everywhere this will be sold, the decisions // affect somebody's livelihood, and a customer who assumes the software is doing the screening // has both a legal problem and a moral one. So this section says plainly that the customer is // the employer, that the agent does not make employment decisions, and that where the agent may // go when reading applications is something the customer sets deliberately at setup. // // That mirrors what the product already enforces: lib/recruitingIntake.ts makes the screening // authority a required question with "summarize only, I read every application myself" offered // first, and asks for the fairness rules directly rather than assuming them. // // Not reviewed by a lawyer, and governing law is asserted from the business address rather than // on advice. Have counsel read this before relying on it, particularly the employment paragraph.
-const EFFECTIVE = "September 6, 2026";
+const EFFECTIVE = "December 28, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -98,7 +98,7 @@ const SECTIONS: LegalSection[] = [
     blocks: [
       {
         kind: "prose",
-        text: `This site links out to Apollo Claw and to Cal.com for booking a call, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
+        text: `This site links out to Apollo Claw, where a call is booked on a calendar run by Cal.com, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
       },
     ],
   },
