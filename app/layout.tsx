@@ -38,7 +38,7 @@ const organizationSchema = {
       url: SITE_URL,
       description:
         "AI hiring support for in-house talent teams, recruiting agencies, high-volume hiring and small businesses. Job adverts, application summaries, candidate outreach, interview scheduling and candidate communication. It summarizes, people decide.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",
