@@ -143,8 +143,4 @@ export const FAQS = [
     q: "Does it replace a recruiter?",
     a: "It replaces the part of recruiting that is scheduling, chasing, summarizing and typing. The judgment about people stays with people. Most teams find the same recruiter runs meaningfully more open roles.",
   },
-  {
-    q: "What does it cost?",
-    a: "It depends on your ATS, your hiring volume and your compliance requirements. Book a discovery call and we will scope it with you.",
-  },
 ];
