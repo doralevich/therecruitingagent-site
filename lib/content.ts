@@ -46,10 +46,10 @@ export const CAPABILITIES = [
 
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Tell It What a Great Hire Looks Like",
-    body: "The roles, the hard requirements, and the thing a resume would miss entirely. Then the rules: how far it may go reviewing applications, the fairness requirements it must follow, and what always waits for you before it reaches a candidate. That is the questionnaire, and your agent is built from it and running in about fifteen minutes.",
+    body: "The roles, the hard requirements, and the thing a resume would miss entirely. Then the rules: how far it may go reviewing applications, the fairness requirements it must follow, and what always waits for you before it reaches a candidate. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -137,7 +137,7 @@ export const FAQS = [
   },
   {
     q: "How long does setup take?",
-    a: "About fifteen minutes. The questionnaire is the configuration: your roles, your hard requirements, your interview process, your fairness rules and how you want candidates treated. Your agent is built from it and running as soon as you connect your tools. Hands-on onboarding and 30 days of training are available as an add-on, and come with every custom deployment.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your roles, your hard requirements, your interview process, your fairness rules and how you want candidates treated. Then we build your agent and run it through real scenarios before go-live.",
   },
   {
     q: "Does it replace a recruiter?",
@@ -145,6 +145,6 @@ export const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "You can build your agent online and see the price before you pay anything. For a deployment scoped to your ATS, your hiring volume and your compliance requirements, book a consultation and we will give you a number.",
+    a: "It depends on your ATS, your hiring volume and your compliance requirements. Book a discovery call and we will scope it with you.",
   },
 ];
