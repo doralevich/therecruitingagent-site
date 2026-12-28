@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "Whether it screens or rejects candidates, bias and EEO, ATS compatibility, setup time, agency use, cost, and the decisions The Recruiting Agent will never make.",
+    "Whether it screens or rejects candidates, bias and EEO, ATS compatibility, agency use, and the decisions The Recruiting Agent will never make.",
   path: "/faq",
   keywords: [
     "recruiting AI FAQ",
-    "recruiting AI cost",
     "ATS AI compatibility",
-    "AI agent setup time",
   ],
 });
 
