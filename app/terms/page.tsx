@@ -13,14 +13,14 @@ export const metadata: Metadata = {
 
 // TERMS FOR THIS WEBSITE, and deliberately nothing more.
 //
-// This site sells nothing directly: every CTA hands off to Apollo Claw, where the purchase, the
+// This site sells nothing directly: every CTA books a discovery call with Apollo Claw, where the
 // account and the service relationship live. So these terms cover reading these pages, and say
-// plainly that buying an agent is a separate agreement made there. They are NOT a substitute for
+// plainly that having an agent built is a separate agreement made there. They are NOT a substitute for
 // a customer agreement, and the "What you are agreeing to" section says so rather than implying
 // this page governs the product.
 //
 // The boundary section here is about EMPLOYMENT DECISIONS, because that is this product's // actual failure mode. Hiring is regulated nearly everywhere this will be sold, the decisions // affect somebody's livelihood, and a customer who assumes the software is doing the screening // has both a legal problem and a moral one. So this section says plainly that the customer is // the employer, that the agent does not make employment decisions, and that where the agent may // go when reading applications is something the customer sets deliberately at setup. // // That mirrors what the product already enforces: lib/recruitingIntake.ts makes the screening // authority a required question with "summarize only, I read every application myself" offered // first, and asks for the fairness rules directly rather than assuming them. // // Not reviewed by a lawyer, and governing law is asserted from the business address rather than // on advice. Have counsel read this before relying on it, particularly the employment paragraph.
-const EFFECTIVE = "December 28, 2026";
+const EFFECTIVE = "December 30, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -41,7 +41,7 @@ const SECTIONS: LegalSection[] = [
       },
       {
         kind: "prose",
-        text: `Building, buying, and using ${SITE_NAME} happens on Apollo Claw at ${PARENT_SITE}. That is a separate relationship, governed by the terms and the order you agree to there at the time of purchase, together with any written agreement signed with Apollo Claw. Nothing on this page changes those, and nothing on this page creates a contract to supply an agent.`,
+        text: `${SITE_NAME} is built and run by Apollo Claw (${PARENT_SITE}). Becoming a client starts with a discovery call and is a separate relationship, governed by the Apollo Claw terms and any written agreement you sign with Apollo Claw. Nothing on this page changes those, and nothing on this page creates a contract to supply an agent.`,
       },
     ],
   },
@@ -57,7 +57,7 @@ const SECTIONS: LegalSection[] = [
         items: [
           "Descriptions of capability describe what the agent is built to do, not a guarantee of any particular result in your business.",
           "Any figures, timeframes, or example outcomes are illustrative. Results depend on your market, your data, your systems, and how you use the agent.",
-          "Pricing and features shown here can change. The price that binds is the one shown at checkout on Apollo Claw.",
+          "Features described here can change. Your scope and price are the ones you agree with Apollo Claw, not anything on this site.",
         ],
       },
     ],
@@ -111,7 +111,7 @@ const SECTIONS: LegalSection[] = [
       },
       {
         kind: "prose",
-        text: "To the extent the law allows, Apollo Claw is not liable for indirect or consequential loss arising from your use of this website, including lost profits or lost business. Nothing here limits liability that cannot be limited by law, including for fraud or for death or personal injury caused by negligence. Liability for the product itself is dealt with in the agreement you enter at the time of purchase, not here.",
+        text: "To the extent the law allows, Apollo Claw is not liable for indirect or consequential loss arising from your use of this website, including lost profits or lost business. Nothing here limits liability that cannot be limited by law, including for fraud or for death or personal injury caused by negligence. Liability for the product itself is dealt with in your agreement with Apollo Claw, not here.",
       },
     ],
   },
@@ -140,7 +140,7 @@ export default function Page() {
     <LegalDoc
       title="Terms of Use"
       effective={EFFECTIVE}
-      intro="These terms cover this website. Buying and using the agent itself happens on Apollo Claw and is governed by the agreement you make there."
+      intro="These terms cover this website. The agent itself is covered by your separate agreement with Apollo Claw."
       sections={SECTIONS}
     />
   );
